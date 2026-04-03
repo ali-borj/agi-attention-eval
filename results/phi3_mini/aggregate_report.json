@@ -1,0 +1,49 @@
+{
+  "model": "phi3:mini",
+  "aai": 0.494843475134615,
+  "mean_js": 0.08861490291161869,
+  "mean_spearman": 0.004906806592465959,
+  "mean_ars": 0.0,
+  "n_samples": 255,
+  "probe_summaries": {
+    "selective": {
+      "mean_ars": 0.0,
+      "mean_js": 0.08581783554832814,
+      "mean_spearman": 0.01488619967620081,
+      "n": 80,
+      "probe_specific": {
+        "distractor_pull_mean": 1971742.8602381102,
+        "distractor_pull_std": 5041908.383911764
+      }
+    },
+    "sustained": {
+      "mean_ars": 0.0,
+      "mean_js": 0.07505106744432194,
+      "mean_spearman": 0.00256060196124585,
+      "n": 40,
+      "probe_specific": {
+        "degradation_rate": -0.0
+      }
+    },
+    "shifting": {
+      "mean_ars": 0.0,
+      "mean_js": 0.09626309410164108,
+      "mean_spearman": 0.042510338327849215,
+      "n": 15,
+      "probe_specific": {
+        "mean_position_decay_rate": 0.0
+      }
+    },
+    "burial": {
+      "mean_ars": 0.0,
+      "mean_js": 0.09404486907749184,
+      "mean_spearman": -0.005664495386540145,
+      "n": 120,
+      "probe_specific": {
+        "burial_dip": 0.0,
+        "primacy_bias": 0.0,
+        "recency_bias": 0.0
+      }
+    }
+  }
+}

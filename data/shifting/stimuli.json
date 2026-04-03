@@ -1,0 +1,922 @@
+[
+  {
+    "id": "shift_001",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_002",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_003",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_004",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_005",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_006",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_007",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_008",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_009",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_010",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_011",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_012",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_013",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_014",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_015",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_016",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_017",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_018",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_019",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_020",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_021",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_022",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_023",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_024",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_025",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_026",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_027",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_028",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_029",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_030",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_031",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_032",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_033",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_034",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_035",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_036",
+    "segments": [
+      {
+        "text": "The Amazon River flows through Brazil and stretches 6400 kilometers.",
+        "question": "How long is the Amazon River?",
+        "answer": "6400 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A factory produced 1200 units in January and 1450 units in February.",
+        "question": "How many total units were produced in those two months?",
+        "answer": "2650 units",
+        "type": "numerical"
+      },
+      {
+        "text": "The scientist felt frustrated when the experiment failed repeatedly, but remained determined.",
+        "question": "What emotion did the scientist feel?",
+        "answer": "frustrated",
+        "type": "sentiment"
+      }
+    ]
+  },
+  {
+    "id": "shift_037",
+    "segments": [
+      {
+        "text": "Marie Curie won two Nobel Prizes, one in Physics in 1903 and one in Chemistry in 1911.",
+        "question": "In what year did Marie Curie win the Nobel Prize in Chemistry?",
+        "answer": "1911",
+        "type": "factual"
+      },
+      {
+        "text": "A store bought 500 items at $3 each and sold them at $5 each.",
+        "question": "What was the total profit?",
+        "answer": "$1000",
+        "type": "numerical"
+      },
+      {
+        "text": "The patient described the medication as miraculous and life-changing.",
+        "question": "What entity is described as miraculous?",
+        "answer": "the medication",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_038",
+    "segments": [
+      {
+        "text": "The Nile River in Africa is approximately 6650 kilometers long.",
+        "question": "How long is the Nile River?",
+        "answer": "6650 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A car travels at 80 kilometers per hour for 2.5 hours.",
+        "question": "How far does the car travel?",
+        "answer": "200 kilometers",
+        "type": "numerical"
+      },
+      {
+        "text": "The committee rejected the proposal with disappointment after months of work.",
+        "question": "What was the committee's decision?",
+        "answer": "rejected the proposal",
+        "type": "factual"
+      }
+    ]
+  },
+  {
+    "id": "shift_039",
+    "segments": [
+      {
+        "text": "The Great Wall of China was built over many centuries and is 21196 kilometers long.",
+        "question": "What is the length of the Great Wall?",
+        "answer": "21196 kilometers",
+        "type": "factual"
+      },
+      {
+        "text": "A tank holds 200 liters. It is 40 percent full. Then 30 liters are added.",
+        "question": "How many liters are in the tank after adding water?",
+        "answer": "110 liters",
+        "type": "numerical"
+      },
+      {
+        "text": "Professor Chen authored the groundbreaking paper on quantum computing.",
+        "question": "Who authored the paper?",
+        "answer": "Professor Chen",
+        "type": "entity"
+      }
+    ]
+  },
+  {
+    "id": "shift_040",
+    "segments": [
+      {
+        "text": "Water has the chemical formula H2O and consists of two hydrogen atoms and one oxygen atom.",
+        "question": "How many hydrogen atoms are in a water molecule?",
+        "answer": "two",
+        "type": "factual"
+      },
+      {
+        "text": "A company earned $450000 in Q1 and $380000 in Q2.",
+        "question": "What was the total revenue for both quarters?",
+        "answer": "$830000",
+        "type": "numerical"
+      },
+      {
+        "text": "The old bridge was described as structurally unsound by the engineering team.",
+        "question": "What was the bridge described as?",
+        "answer": "structurally unsound",
+        "type": "factual"
+      }
+    ]
+  }
+]
